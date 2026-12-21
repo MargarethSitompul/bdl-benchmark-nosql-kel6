@@ -1,0 +1,13 @@
+database,run,operation,count,total_time_s,throughput_ops_s,avg_latency_ms,p95_ms,p99_ms
+ScyllaDB,1,bulk_insert,100000,32.8313,3045.88,,,
+ScyllaDB,1,read_by_key,1000,15.8811,62.97,15.878,16.594,17.782
+ScyllaDB,1,filter_query,1000,0.1242,8054.4,124.156,,
+ScyllaDB,1,update,1000,15.6013,64.1,15.597,16.484,17.137
+ScyllaDB,2,bulk_insert,100000,40.3547,2478.02,,,
+ScyllaDB,2,read_by_key,1000,16.3653,61.1,16.362,16.72,23.882
+ScyllaDB,2,filter_query,1000,0.106,9435.78,105.98,,
+ScyllaDB,2,update,1000,16.1291,62.0,16.126,16.482,17.337
+ScyllaDB,3,bulk_insert,100000,30.6279,3264.99,,,
+ScyllaDB,3,read_by_key,1000,16.4908,60.64,16.48,16.901,25.903
+ScyllaDB,3,filter_query,1000,0.1758,5689.22,175.771,,
+ScyllaDB,3,update,1000,15.8744,62.99,15.871,16.553,17.006

@@ -1,0 +1,13 @@
+database,run,operation,count,total_time_s,throughput_ops_s,avg_latency_ms,p95_ms,p99_ms
+DynamoDB Local,1,bulk_insert,100000,2570.7839,38.9,,,
+DynamoDB Local,1,read_by_key,1000,50.7103,19.72,50.7,54.286,107.547
+DynamoDB Local,1,filter_query,1000,7.9618,125.6,7961.85,,
+DynamoDB Local,1,update,1000,56.9538,17.56,56.933,69.429,93.222
+DynamoDB Local,2,bulk_insert,100000,6311.4291,15.84,,,
+DynamoDB Local,2,read_by_key,1000,68.2002,14.66,68.158,76.349,613.568
+DynamoDB Local,2,filter_query,1000,6.4605,154.79,6460.466,,
+DynamoDB Local,2,update,1000,72.3486,13.82,72.292,80.597,523.74
+DynamoDB Local,3,bulk_insert,100000,4018.5481,24.88,,,
+DynamoDB Local,3,read_by_key,1000,51.2041,19.53,51.18,66.21,127.833
+DynamoDB Local,3,filter_query,1000,7.6371,130.94,7637.114,,
+DynamoDB Local,3,update,1000,86.5335,11.56,86.481,80.195,155.727

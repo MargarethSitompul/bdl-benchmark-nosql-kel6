@@ -1,0 +1,26 @@
+﻿services:
+  scylladb:
+    image: scylladb/scylla:latest
+    container_name: scylla-db
+    command: --smp 1 --memory 1G
+    ports:
+      - "9042:9042"
+    volumes:
+      - scylla-data:/var/lib/scylla
+    restart: unless-stopped
+
+  dynamodb-local:
+    image: amazon/dynamodb-local:latest
+    container_name: dynamodb-local
+    command: "-jar DynamoDBLocal.jar -sharedDb -dbPath /home/dynamodblocal/data"
+    ports:
+      - "8000:8000"
+    volumes:
+      - dynamodb-data:/home/dynamodblocal/data
+    restart: unless-stopped
+
+volumes:
+  scylla-data:
+    external: true
+  dynamodb-data:
+    external: true

@@ -9,7 +9,7 @@ Repositori ini berisi eksperimen untuk membandingkan performa dua basis data NoS
 
 | No. | Nama | NIM | Program Studi |
 |---:|---|---|---|
-| 1 | Margaretha Bungaran Sitompul | 12S24006 | S1 Sistem Informasi, IT Del |
+| 1 | Margareth Bungaran Sitompul | 12S24006 | S1 Sistem Informasi, IT Del |
 | 2 | Desnita Pardosi | 12S24043 | S1 Sistem Informasi, IT Del |
 
 ## Tujuan
